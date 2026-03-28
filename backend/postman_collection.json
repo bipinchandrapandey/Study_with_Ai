@@ -1,0 +1,163 @@
+{
+    "info": {
+        "_postman_id": "mockgen-local-collection",
+        "name": "MockGen Local API",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Auth",
+            "item": [
+                {
+                    "name": "Sign Up",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"name\": \"Test User\",\n    \"email\": \"test@example.com\",\n    \"password\": \"password123\",\n    \"passwordConfirmation\": \"password123\"\n}"
+                        },
+                        "url": {
+                            "raw": "http://localhost:9008/api/auth/sign-up-email",
+                            "protocol": "http",
+                            "host": [
+                                "localhost"
+                            ],
+                            "port": "9008",
+                            "path": [
+                                "api",
+                                "auth",
+                                "sign-up-email"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "Sign In",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"email\": \"test@example.com\",\n    \"password\": \"password123\"\n}"
+                        },
+                        "url": {
+                            "raw": "http://localhost:9008/api/auth/sign-in-email",
+                            "protocol": "http",
+                            "host": [
+                                "localhost"
+                            ],
+                            "port": "9008",
+                            "path": [
+                                "api",
+                                "auth",
+                                "sign-in-email"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "Sign Out",
+                    "request": {
+                        "method": "POST",
+                        "header": [],
+                        "url": {
+                            "raw": "http://localhost:9008/api/auth/sign-out",
+                            "protocol": "http",
+                            "host": [
+                                "localhost"
+                            ],
+                            "port": "9008",
+                            "path": [
+                                "api",
+                                "auth",
+                                "sign-out"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "Get Session",
+                    "request": {
+                        "method": "GET",
+                        "header": [],
+                        "url": {
+                            "raw": "http://localhost:9008/api/auth/get-session",
+                            "protocol": "http",
+                            "host": [
+                                "localhost"
+                            ],
+                            "port": "9008",
+                            "path": [
+                                "api",
+                                "auth",
+                                "get-session"
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "name": "AI",
+            "item": [
+                {
+                    "name": "Generate Test",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"prompt\": \"Generate a 5 question quiz about React Hooks\",\n    \"model\": \"gemini-2.5-flash\"\n}"
+                        },
+                        "url": {
+                            "raw": "http://localhost:9008/api/generate-test",
+                            "protocol": "http",
+                            "host": [
+                                "localhost"
+                            ],
+                            "port": "9008",
+                            "path": [
+                                "api",
+                                "generate-test"
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Health",
+            "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                    "raw": "http://localhost:9008/health",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "9008",
+                    "path": [
+                        "health"
+                    ]
+                }
+            }
+        }
+    ]
+}
